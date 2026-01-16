@@ -1,0 +1,13 @@
+langchain==1.2.4
+langchain_community==0.4.1
+scikit_learn==1.8.0
+streamlit==1.53.0
+chromadb==0.4.22 
+ollama==0.1.26 
+pypdf
+python-dotenv
+unstructured 
+openpyxl 
+xlrd 
+python-docx 
+docx2txt
